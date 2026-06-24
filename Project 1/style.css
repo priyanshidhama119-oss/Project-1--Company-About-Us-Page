@@ -1,0 +1,97 @@
+body{
+    font-family: "Segoe UI", Tahoma, sans-serif;
+    background-color: #f8fafc;
+    color: #1f2937;
+    font-size: 16px;
+    margin: 0;
+}
+
+/* HEADER */
+header{
+    background-color: #ffffff;
+    text-align: center;
+    padding: 30px 20px 10px 20px;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+header img{
+    margin-bottom: 8px;
+}
+
+/* COMPANY NAME */
+#company-name{
+    font-family: Georgia, serif;
+    font-size: 52px;
+    color: #111827;
+}
+
+/* NAVIGATION */
+nav{
+    background-color: #f1f5f9;
+    text-align: center;
+    padding: 12px;
+    border-bottom: 1px solid #e5e7eb;
+    margin-top: 0;
+}
+
+nav a{
+    color: #334155;
+    margin: 0 14px;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+nav a:hover{
+    color: #2563eb;
+}
+
+/* MAIN */
+main{
+    width: 80%;
+    margin: 40px auto;
+}
+
+/* SECTIONS */
+section{
+    background-color: #ffffff;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-left: 4px solid #e5e7eb;
+}
+
+/* HEADINGS */
+h2{
+    color: #0f172a;
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+/* TEXT */
+p, ul, address{
+    color: #475569;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+/* CONTACT */
+address{
+    background-color: #f8fafc;
+    padding: 15px;
+    border-left: 4px solid #94a3b8;
+    font-style: normal;
+}
+
+/* LINKS */
+a{
+    color: #2563eb;
+}
+
+/* FOOTER */
+footer{
+    background-color: #ffffff;
+    color: #64748b;
+    text-align: center;
+    padding: 20px;
+    border-top: 1px solid #e5e7eb;
+    font-size: 14px;
+}
